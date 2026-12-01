@@ -109,11 +109,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795935396,
-        "narHash": "sha256-dN1EXGqwPYjrp6rdkqYAYEiF9NAxenS0iFAutm/5Mkg=",
+        "lastModified": 1796023970,
+        "narHash": "sha256-Ym08RoEEOF0p+4wbRa9IxKhSxgk8NXHpbYUZWFk2HX8=",
         "owner": "caelestia-dots",
         "repo": "cli",
-        "rev": "55aaed2e5134bda753be3b52e4d448aac391b86b",
+        "rev": "5c2e942ba56c6d894dcc8b6ce8c675309b268a81",
         "type": "github"
       },
       "original": {
@@ -1420,11 +1420,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
