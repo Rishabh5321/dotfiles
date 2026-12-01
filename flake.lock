@@ -1711,11 +1711,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793774383,
-        "narHash": "sha256-uTPmmZ/khZVpImOGqgFKPqMtJ1M/GGvQxLsQ7Dk60JQ=",
+        "lastModified": 1796082106,
+        "narHash": "sha256-X/bRzW39pa+2js7UQ8HtyjdZUrS16qV+WYJjtHoEcFY=",
         "owner": "Darkkal44",
         "repo": "qylock",
-        "rev": "c2933f27b655a999911e6699e1b2c67e59cbd428",
+        "rev": "cc1235bc83226ba44dfb527527d88081395cf28c",
         "type": "github"
       },
       "original": {
