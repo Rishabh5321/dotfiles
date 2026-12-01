@@ -1896,11 +1896,11 @@
         "nixpkgs": "nixpkgs_12"
       },
       "locked": {
-        "lastModified": 1795700676,
-        "narHash": "sha256-hBCfI7134s+tqrMv3dGpyS0Vg2R+szLqlUpCMA3mF9Q=",
+        "lastModified": 1796076646,
+        "narHash": "sha256-mQkxl9DfhT3tM3Yb+3DH5W3n8VS6emDZOK74j4ox9Ao=",
         "owner": "SurgeDM",
         "repo": "Surge",
-        "rev": "31aeb2bc782b1d3db02960724a659e2091973093",
+        "rev": "c03a34b77194c087999c985ee59dbabd3759a08d",
         "type": "github"
       },
       "original": {
