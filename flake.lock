@@ -1791,11 +1791,11 @@
         "ski": "ski"
       },
       "locked": {
-        "lastModified": 1795992382,
-        "narHash": "sha256-u3TkdYcvEsX6BguWxNaL0z9VdHaqpv4a9zJRxIL74i0=",
+        "lastModified": 1796079336,
+        "narHash": "sha256-blCOFAgozjAfOS5FxMAWPn4Kq6nVsuywy5W4O08NlPE=",
         "owner": "ilyamiro",
         "repo": "serpantinum",
-        "rev": "141d791783116b91cdc708fea66dc9a525e75aa2",
+        "rev": "e9668de90e7ed0dce898f39b758043dd39f3bcc4",
         "type": "github"
       },
       "original": {
