@@ -192,11 +192,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1795893148,
-        "narHash": "sha256-Dz2T8v1bbcTynRxiV1A1LgM0Xvj0o17xVd3NqJvJiqA=",
+        "lastModified": 1796077871,
+        "narHash": "sha256-nKsECQxn3FKhji6HiRxovXiFPYZaXvEcIyE5pqKpvbw=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "b49d077946e3e25f2bd7b0fc389e3bee07fb1dbc",
+        "rev": "3da8e39daa114b0ab795da2def82cae635e578ed",
         "type": "github"
       },
       "original": {
@@ -215,11 +215,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795994760,
-        "narHash": "sha256-E68VCtq8r4mXUC69nVwKmWOndEx7nX8qkNEC86HrEkQ=",
+        "lastModified": 1796094300,
+        "narHash": "sha256-056KIVR7GFuVt+nvCfGAWplzmQOzoNmBHGB4/tI+psU=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "2fc5126d6b562261188808b44d5c4cd828d77e2d",
+        "rev": "789da220b152cdec68555b76cce85bf2ee19dbc1",
         "type": "github"
       },
       "original": {
@@ -315,11 +315,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795884140,
-        "narHash": "sha256-XhDnipbruT9Fs6FShVNpUNBIlC0Vs6Ebs6KSFv/xuRo=",
+        "lastModified": 1796012303,
+        "narHash": "sha256-Qw9Bq2wvHm9avPg/DOFlAi5w12wpe0rfq6307LZf72k=",
         "owner": "duxlabs-dev",
         "repo": "dux-qt-base",
-        "rev": "053a45d0df74dfc4e0cf47e358b7448c8a0b75d8",
+        "rev": "f6514dfab2bdeb4d71e53f70431af3f55288e9de",
         "type": "github"
       },
       "original": {
