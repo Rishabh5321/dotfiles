@@ -40,8 +40,10 @@
       };
 
       # Layout & WM Visibility
+
       showWorkspaceIndex = true;
       showWorkspaceName = false;
+      showOccupiedWorkspacesOnly = true;
       showLauncherButton = true;
       showWorkspaceSwitcher = true;
       showFocusedWindow = true;
@@ -78,6 +80,7 @@
             {
               enabled = true;
               id = "launcherButton";
+              launcherLogoMode = "os";
             }
             "workspaceSwitcher"
             "focusedWindow"
