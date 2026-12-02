@@ -6,7 +6,7 @@
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ../../modules/system
-    ../common/power-redmi.nix
+    ../common/power-server.nix
     ../../modules/desktop/Hypr-dankMaterialShell/main
     inputs.nixos-hardware.nixosModules.xiaomi-redmibook-15-pro-2021
     #./testing-pkgs.nix
