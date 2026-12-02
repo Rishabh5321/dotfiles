@@ -6,7 +6,6 @@
     ./packages.nix
     ./wayland.nix
     ./security.nix
-    # ./lockscreen.nix
-    ./sddm.nix
+    ./lockscreen.nix
   ];
 }

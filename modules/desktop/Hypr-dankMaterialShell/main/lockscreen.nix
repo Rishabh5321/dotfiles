@@ -1,13 +1,13 @@
 { inputs, pkgs, username, ... }:
 {
   imports = [
-    inputs.dankMaterialShell.nixosModules.greeter
+    inputs.dux-greeter.nixosModules.default
   ];
 
-  services.displayManager.dms-greeter = {
+  programs.dms-greeter = {
     enable = true;
-    compositor.name = "hyprland"; # Or "hyprland" or "sway"
-    package = inputs.dankMaterialShell.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    compositor.name = "hyprland"; # Or "niri" or "sway"
+    package = inputs.dux-greeter.packages.${pkgs.stdenv.hostPlatform.system}.default;
     configHome = "/home/${username}";
   };
 }
