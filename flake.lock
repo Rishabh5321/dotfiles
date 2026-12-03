@@ -1770,11 +1770,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796141847,
-        "narHash": "sha256-fgGuam5jr1qb+iT8hZhklvI/GHIMt9Qglx66uKK6FM8=",
+        "lastModified": 1796301849,
+        "narHash": "sha256-Wkcg1iyJQYo5UmrLfb6XxI7U6an4TUH+MdVY96EHeGA=",
         "owner": "Darkkal44",
         "repo": "qylock",
-        "rev": "3b4edd6343b6b5829133aa68de89e80dfb8566a3",
+        "rev": "4bf1400a0383695fb6d3e12b28c35f996a3db9a4",
         "type": "github"
       },
       "original": {
