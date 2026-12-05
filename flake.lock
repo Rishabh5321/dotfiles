@@ -90,11 +90,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1793408108,
-        "narHash": "sha256-TbGJBPTQgjJBd7bTjnx2cdPwHs7xhhDxsPiMl5cJ1p8=",
+        "lastModified": 1796412509,
+        "narHash": "sha256-7/aOfdfXQszFzoCR+k8WBmEUFxv/30TiZgLj9cd0JoA=",
         "owner": "blip-net",
         "repo": "nix",
-        "rev": "8139dec7dd3be72ae5caefad69cc9eacd832fc99",
+        "rev": "41788541a0767e6fa25775f75196dbd49042c7ac",
         "type": "github"
       },
       "original": {
