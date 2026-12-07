@@ -1000,11 +1000,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1796515469,
-        "narHash": "sha256-Y+xL1mD/sYrJlffYcdZeRAil5ZbonlYRYyn0S6ZEwr0=",
+        "lastModified": 1796528601,
+        "narHash": "sha256-LUmT8FF4QkRbGnKGQWU0X5ND0vgVdKaD8wMBBnH/5fM=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "b6b19241a0821e63fad47ba2d20cb24fa6da942b",
+        "rev": "6ac624f4f09b906446530951816bbcc88032656a",
         "type": "github"
       },
       "original": {
