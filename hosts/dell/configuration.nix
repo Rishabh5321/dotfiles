@@ -8,7 +8,7 @@
     ../../modules/system
     ../common/power-server.nix
     # ../common/power-redmi.nix
-    ../../modules/desktop/Hypr-dankMaterialShell/main
+    ../../modules/desktop/sway-low/main
     # ../common/serve.nix
 
     # inputs.nixos-hardware.nixosModules.common-cpu-intel-cpu-only
@@ -16,6 +16,8 @@
     # inputs.nixos-hardware.nixosModules.common-pc-ssd
     # inputs.nixos-hardware.nixosModules.xiaomi-redmibook-15-pro-2021
   ];
+
+  services.fprintd.enable = true;
 
   # networking = {
   #   # 1. Attach the physical port to the bridge
