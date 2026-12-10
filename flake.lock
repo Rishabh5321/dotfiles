@@ -1851,11 +1851,11 @@
         "ski": "ski"
       },
       "locked": {
-        "lastModified": 1796680119,
-        "narHash": "sha256-6hZSSiLGvkRwPqJ7oKQxLmaYV1pgdVuv111KnWl86xA=",
+        "lastModified": 1796857090,
+        "narHash": "sha256-RpbPuqDwF5Hx3gWmFRgy0nDRJRWVAZEVwF9NWuzMKUQ=",
         "owner": "ilyamiro",
         "repo": "serpantinum",
-        "rev": "e7adee4bdf887e59cf04ce52105ea9d63f5d78a1",
+        "rev": "cee7bc5ce8f556e587688ec946618e9f9e53e5d2",
         "type": "github"
       },
       "original": {
