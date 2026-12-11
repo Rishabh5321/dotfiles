@@ -1139,11 +1139,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1796812678,
-        "narHash": "sha256-HMZvifrKrF2vSBKTXkQ0QHLZ7J57WG7jukAb/oTcchM=",
+        "lastModified": 1796910945,
+        "narHash": "sha256-Sk18inPA/bzZVPRSdRQOk47sEFNVGBweMQXxuRiDJLY=",
         "owner": "fufexan",
         "repo": "nix-gaming",
-        "rev": "70dc96628d656d5280a82f9c3e8d50129ae89b79",
+        "rev": "051cb0290294a1ef27c1862ac764280081f7c9c7",
         "type": "github"
       },
       "original": {
