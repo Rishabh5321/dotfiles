@@ -158,11 +158,11 @@
         "quickshell": "quickshell_2"
       },
       "locked": {
-        "lastModified": 1796905471,
-        "narHash": "sha256-rIxkA9KXCQB3qtvbGmG5jZuOA5Ns52Nqg34nWQZPn2o=",
+        "lastModified": 1797062443,
+        "narHash": "sha256-ElJfPot7NYoPBaA3B+pNY62jtLjkpo0BtTW0Pp/WFR8=",
         "owner": "caelestia-dots",
         "repo": "shell",
-        "rev": "795e435086ecc938d3d2cdaede42a0dcaf081170",
+        "rev": "179c62031306f1d493d0904fdf42f5a128671ac9",
         "type": "github"
       },
       "original": {
