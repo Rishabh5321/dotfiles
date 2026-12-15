@@ -1162,11 +1162,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797200029,
-        "narHash": "sha256-s1JXN7nW8xn2RLlcH8h+vh6jNzT/ar93FPULb7tn0P0=",
+        "lastModified": 1797323320,
+        "narHash": "sha256-8qJqPrX1h8g39GrcanZT6fGuDvFNPUciTb8TzhPVaFg=",
         "owner": "FlameFlag",
         "repo": "nixcord",
-        "rev": "eb4246bc6770aa07528fac3f793d86ed7aaca0a1",
+        "rev": "30e741a8dd6d9ea918a99f66389b17612e134145",
         "type": "github"
       },
       "original": {
