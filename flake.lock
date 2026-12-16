@@ -208,11 +208,11 @@
     "dank-qml-common_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1797276319,
-        "narHash": "sha256-VW8JWM6wWbZ4I/iHgtpDa0hAf3nmmhXJ2OcSRvLyXZg=",
+        "lastModified": 1797352669,
+        "narHash": "sha256-hfEPBlR5C1VLE1YYrknvX5lYqd+AyIvQyjoK0O+FlOQ=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "c38fe5665b41b06fda204377a703de7170f3674d",
+        "rev": "005e3a40c073ce22ea72d92adf80fc4ec3614af6",
         "type": "github"
       },
       "original": {
@@ -326,17 +326,17 @@
     "dux-greeter": {
       "inputs": {
         "dank-qml-common": "dank-qml-common_2",
-        "dux-qt-base": "dux-qt-base_2",
+        "dux-qt-runtime": "dux-qt-runtime",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797309772,
-        "narHash": "sha256-pjehDbiFhN7H5WF6LKFOvPsm6P9M4akU7sUXY7RU5TE=",
+        "lastModified": 1797391551,
+        "narHash": "sha256-DAceJX3line9zPVimDGrSFolOJXiuLtC9t7OWELqe5w=",
         "owner": "duxlabs-dev",
         "repo": "dux-greeter",
-        "rev": "3e3edf1b108ae4f4d644856a886919b70fd29b2c",
+        "rev": "34fad528373ec161d30a9548827d57684b4a93a1",
         "type": "github"
       },
       "original": {
@@ -366,7 +366,7 @@
         "type": "github"
       }
     },
-    "dux-qt-base_2": {
+    "dux-qt-runtime": {
       "inputs": {
         "nixpkgs": [
           "dux-greeter",
@@ -374,16 +374,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797291328,
-        "narHash": "sha256-6qKSmjrEghSVaVtyigmNg5J5wjHK5Z4wn2trB0GsEWk=",
+        "lastModified": 1797389818,
+        "narHash": "sha256-tDUfRAeEou4L3sUgBH+jWcP/yMY3xkl7RkqrEQVIBiY=",
         "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
-        "rev": "ea3d793b04b9358f035bc4b18ad52041f5eacfef",
+        "repo": "dux-qt-runtime",
+        "rev": "1e4dee0527af4718b30093e6d2d5c5992ed857b3",
         "type": "github"
       },
       "original": {
         "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
+        "repo": "dux-qt-runtime",
         "type": "github"
       }
     },
