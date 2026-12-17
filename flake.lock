@@ -192,11 +192,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1797276319,
-        "narHash": "sha256-VW8JWM6wWbZ4I/iHgtpDa0hAf3nmmhXJ2OcSRvLyXZg=",
+        "lastModified": 1797453937,
+        "narHash": "sha256-nlyJGlFAZLzR7toe1iFEYSTCI39BQkRMskbLefY1UAQ=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "c38fe5665b41b06fda204377a703de7170f3674d",
+        "rev": "91da78d41a3177fd2eb2366a27c8ddcb9fe1e130",
         "type": "github"
       },
       "original": {
@@ -224,18 +224,18 @@
     "dankMaterialShell": {
       "inputs": {
         "dank-qml-common": "dank-qml-common",
-        "dux-qt-base": "dux-qt-base",
+        "dux-qt-runtime": "dux-qt-runtime",
         "flake-compat": "flake-compat",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797338253,
-        "narHash": "sha256-iEL/9khM5Jh848oIb5gVXZ8TeMVAKWGyn01aiG7AtLE=",
+        "lastModified": 1797461264,
+        "narHash": "sha256-iMnlLeMnHg6J97xg2Fjstugx52lTUElFGVn32UAiP1o=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "ee50dfb45d266006bda290f5ea33e1e579070514",
+        "rev": "bf57680fb75b4e639e7a150980dbb9002c467de5",
         "type": "github"
       },
       "original": {
@@ -326,7 +326,7 @@
     "dux-greeter": {
       "inputs": {
         "dank-qml-common": "dank-qml-common_2",
-        "dux-qt-runtime": "dux-qt-runtime",
+        "dux-qt-runtime": "dux-qt-runtime_2",
         "nixpkgs": [
           "nixpkgs"
         ]
@@ -345,7 +345,7 @@
         "type": "github"
       }
     },
-    "dux-qt-base": {
+    "dux-qt-runtime": {
       "inputs": {
         "nixpkgs": [
           "dankMaterialShell",
@@ -353,20 +353,20 @@
         ]
       },
       "locked": {
-        "lastModified": 1797291328,
-        "narHash": "sha256-6qKSmjrEghSVaVtyigmNg5J5wjHK5Z4wn2trB0GsEWk=",
+        "lastModified": 1797452917,
+        "narHash": "sha256-BUzHmYnUAxwdqLk8KIgK/0oQAeCpZB5gGAEvhMTDfEk=",
         "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
-        "rev": "ea3d793b04b9358f035bc4b18ad52041f5eacfef",
+        "repo": "dux-qt-runtime",
+        "rev": "8cc86404398735a1a0f17343e64d401e03804d1c",
         "type": "github"
       },
       "original": {
         "owner": "duxlabs-dev",
-        "repo": "dux-qt-base",
+        "repo": "dux-qt-runtime",
         "type": "github"
       }
     },
-    "dux-qt-runtime": {
+    "dux-qt-runtime_2": {
       "inputs": {
         "nixpkgs": [
           "dux-greeter",
