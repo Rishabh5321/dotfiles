@@ -109,11 +109,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797569600,
-        "narHash": "sha256-Ez1n/TQ/vX+ON5kvAhlw8R3/re3svEGPoUsofUzJNrY=",
+        "lastModified": 1797680516,
+        "narHash": "sha256-Lk5CxNEg9LoQ4aBaz0MMjfkZlb7h5tlEnQVc9r2EVwk=",
         "owner": "caelestia-dots",
         "repo": "cli",
-        "rev": "86d44cad45a50c8bb210659d4aef75f36f7cf136",
+        "rev": "686e9c08cc1bb3b01becc9daa2520d3acabb3179",
         "type": "github"
       },
       "original": {
