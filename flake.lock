@@ -105,15 +105,16 @@
     },
     "caelestia-cli": {
       "inputs": {
+        "caelestia-lib": "caelestia-lib",
         "caelestia-shell": "caelestia-shell",
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797680516,
-        "narHash": "sha256-Lk5CxNEg9LoQ4aBaz0MMjfkZlb7h5tlEnQVc9r2EVwk=",
+        "lastModified": 1797798149,
+        "narHash": "sha256-CCj+oauwhaqErATTdV/k12QwmFD+jPUxW0u8aKbmV/A=",
         "owner": "caelestia-dots",
         "repo": "cli",
-        "rev": "686e9c08cc1bb3b01becc9daa2520d3acabb3179",
+        "rev": "979a5e79299cbd4144f59435c1754093f85f9a8b",
         "type": "github"
       },
       "original": {
@@ -122,10 +123,36 @@
         "type": "github"
       }
     },
+    "caelestia-lib": {
+      "inputs": {
+        "m3colours": "m3colours",
+        "nixpkgs": [
+          "caelestia-cli",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797780932,
+        "narHash": "sha256-R50nEBAKjzZXkZnlZgZO4JJ9CG+/PW5ESolSUuewD1k=",
+        "owner": "caelestia-dots",
+        "repo": "lib",
+        "rev": "4b30efa6a40e8e3268d3980a992ffa9aae1a880e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "caelestia-dots",
+        "repo": "lib",
+        "type": "github"
+      }
+    },
     "caelestia-shell": {
       "inputs": {
         "caelestia-cli": [
           "caelestia-cli"
+        ],
+        "caelestia-lib": [
+          "caelestia-cli",
+          "caelestia-lib"
         ],
         "m3shapes": "m3shapes",
         "nixpkgs": [
@@ -135,11 +162,11 @@
         "quickshell": "quickshell"
       },
       "locked": {
-        "lastModified": 1797518792,
-        "narHash": "sha256-LA/Te/3L7VrzCzBLUHhLc7hZm7Oxv4f1ygG26WO4aq0=",
+        "lastModified": 1797795699,
+        "narHash": "sha256-OJRURmXbum1oGCTtSeZ/OqyQQDcilNJZ8Ke6sbQxZDQ=",
         "owner": "caelestia-dots",
         "repo": "shell",
-        "rev": "39fab9b5c7d8d8e3544af9396e4936eaea29ce45",
+        "rev": "dd7414e21f7185ac0c4b1bea15b7beb9cff9ff91",
         "type": "github"
       },
       "original": {
@@ -943,6 +970,23 @@
         "owner": "pabloaul",
         "ref": "main",
         "repo": "lsfg-vk-flake",
+        "type": "github"
+      }
+    },
+    "m3colours": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792825273,
+        "narHash": "sha256-17Y5ECDDttTAk4skRxuk3T97J48yzRZ43K+zg5lEwLw=",
+        "owner": "soramanew",
+        "repo": "m3colours",
+        "rev": "f38b9185357d22bd1b63e7dd14c0c044c268c4cd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "soramanew",
+        "repo": "m3colours",
+        "rev": "f38b9185357d22bd1b63e7dd14c0c044c268c4cd",
         "type": "github"
       }
     },
