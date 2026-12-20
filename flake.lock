@@ -1956,11 +1956,11 @@
         "nixpkgs": "nixpkgs_12"
       },
       "locked": {
-        "lastModified": 1797240330,
-        "narHash": "sha256-5MYIwVzFqFzpiwjIoLZJ6fnHf/0WF4L3d1bnJhSqNwE=",
+        "lastModified": 1797785953,
+        "narHash": "sha256-dXD5q6cC9cgs9dz9lp7ygi/S5EoU6AT7LDLuwHPf4Dk=",
         "owner": "SurgeDM",
         "repo": "Surge",
-        "rev": "d6c6f8761261ba3439cfdb8e40f132164e321c76",
+        "rev": "8f58c9c166b7e5b3c88ff7ea08b00ca5129ce4ba",
         "type": "github"
       },
       "original": {
