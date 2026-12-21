@@ -10,7 +10,7 @@ def "main clean-actions" [] {
 
   loop {
     let runs = (^gh api $"($runurl)?per_page=100&status=completed" | from json)
-    let wf_runs = ($runs | get -i workflow_runs | skip $keep_runs)
+    let wf_runs = ($runs | get -o workflow_runs | skip $keep_runs)
     if ($wf_runs | length) == 0 {
       print -e "nothing to do!"
       break
