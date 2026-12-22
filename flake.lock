@@ -787,11 +787,11 @@
         "zon2nix": "zon2nix"
       },
       "locked": {
-        "lastModified": 1797780223,
-        "narHash": "sha256-7jyBboz2XH6rhDmwWAOpOOU/02qeB/+RWcEsWe6RUqc=",
+        "lastModified": 1797899649,
+        "narHash": "sha256-cJM8FUwMk2ESUqUqeYXNYX4q/3jntNz7wy1Z2cHmbuE=",
         "owner": "ghostty-org",
         "repo": "ghostty",
-        "rev": "82796d8c6056bde6fd4e9b95101488a13378caa6",
+        "rev": "8f8705b5dd28b6bf67d080ee8d48705e2a3e285f",
         "type": "github"
       },
       "original": {
