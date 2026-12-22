@@ -1223,11 +1223,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1797889500,
-        "narHash": "sha256-oyud6d4hIci2W9N3gNnJlMUsKAUKBFXiLabFGdBb8NQ=",
+        "lastModified": 1797919709,
+        "narHash": "sha256-52t71WPtd06KEDFNUqxo4REDcwweQv8wxGciaGcXFDE=",
         "owner": "fufexan",
         "repo": "nix-gaming",
-        "rev": "5c60b8358f43f5844399c82f89cc95e1a399e7a1",
+        "rev": "ef065e2083d0904c299861b184323da9431e479f",
         "type": "github"
       },
       "original": {
