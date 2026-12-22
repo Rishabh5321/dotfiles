@@ -1264,11 +1264,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796159785,
-        "narHash": "sha256-S/tkuZrcn32tZIqhUzOJHkb7/iPViJoyxQ+Q4U/HY7A=",
+        "lastModified": 1797868901,
+        "narHash": "sha256-+0caRG8b+oxX9wqqLUc4zhspOdEU6c4cRU+aGKzSMgE=",
         "owner": "ed7ed",
         "repo": "nixos-plymouth-theme",
-        "rev": "b96f01eca6c25c6cc4eeee06dfc25a8726a6f471",
+        "rev": "28964a5871cabf9d66d628115d79f2d1c0247a36",
         "type": "github"
       },
       "original": {
