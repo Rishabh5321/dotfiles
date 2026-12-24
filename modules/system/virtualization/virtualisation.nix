@@ -12,7 +12,7 @@
     win-spice
     adwaita-icon-theme
     # libguestfs # Useful for accessing VM disks from the host
-    bridge-utils # For managing virtual networks
+    # bridge-utils # For managing virtual networks
   ];
 
   virtualisation = {
