@@ -127,7 +127,7 @@ jobs:
         with:
           name: build-logs-${{ matrix.hostname }}
           path: logs/
-          retention-days: 5
+          retention-days: 7
 
   notify_telegram:
     name: Send Telegram Notification
