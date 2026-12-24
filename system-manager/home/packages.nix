@@ -132,7 +132,6 @@
     qt5.qtsvg # Qt5 SVG support
 
     # --- Custom / Flake Inputs ---
-    inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.antigravity
     inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.ab-download-manager
     inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.anymex
     inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.better-control

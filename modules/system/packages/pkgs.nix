@@ -214,7 +214,6 @@
       proton-vpn
 
       # --- Custom / Flake Inputs ---
-      inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.antigravity
       inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.ab-download-manager
       # inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.anymex
       inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.bitchord
