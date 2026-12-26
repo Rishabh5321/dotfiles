@@ -230,11 +230,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1798238187,
-        "narHash": "sha256-bZ3Rz0FfbqgG4fi7rflVskE3L3JKI7yyuyWZa79Z3UY=",
+        "lastModified": 1798320822,
+        "narHash": "sha256-oUnzGj9L/mVXt6wUp+d5Qy8JFA59MZmOTfeiO0NnnnE=",
         "owner": "Rishabh5321",
         "repo": "custom-packages-flake",
-        "rev": "0291d1b1667fde781cb8184744fb1771b5d137d8",
+        "rev": "d0606d0f6e0facc94b649b20f4bd6e81faf4ed6d",
         "type": "github"
       },
       "original": {
