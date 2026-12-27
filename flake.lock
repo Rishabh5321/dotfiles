@@ -1992,11 +1992,11 @@
         "systems": "systems_7"
       },
       "locked": {
-        "lastModified": 1797760855,
-        "narHash": "sha256-SSC3MIplF+aBU1MxF87WZVmNolPAfC3zJ1uSGX0pKBE=",
+        "lastModified": 1798369371,
+        "narHash": "sha256-G25JXSMhw4XQcTREh7YWob7jAt6KvJ2tV8obz+8WPeQ=",
         "owner": "Gerg-L",
         "repo": "spicetify-nix",
-        "rev": "67e42004ace9d2f0b7ced130b0ee7ffd40ea88a9",
+        "rev": "b2b934c6e904ef3dfb7096f5f3be625f5fe579f5",
         "type": "github"
       },
       "original": {
