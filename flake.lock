@@ -386,11 +386,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798302265,
-        "narHash": "sha256-9CxLo3S8X5bXtk15oPUmsgR7o3aNDQKcI7BrLQqTOR4=",
+        "lastModified": 1798368277,
+        "narHash": "sha256-eTNS9aw3/AoVgyHQKlZgefQFN8TUZTQ/QJzdRRP3nuI=",
         "owner": "duxlabs-dev",
         "repo": "dux-greeter",
-        "rev": "460805771c40318d24e10b5ce6c5b6183f3faa63",
+        "rev": "1dfbaa59b6811cadbda4a574944635a46b6906da",
         "type": "github"
       },
       "original": {
