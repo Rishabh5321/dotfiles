@@ -114,11 +114,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798266626,
-        "narHash": "sha256-hjCLFHS0nHFPvMeEXelQ2iDvDUGWlYMZSiMV1OtRRoA=",
+        "lastModified": 1798343463,
+        "narHash": "sha256-IIPJneALfGU/ogRzhWP2fG2JQLH0UYFL58BG7BsoMy4=",
         "owner": "caelestia-dots",
         "repo": "cli",
-        "rev": "7e7eabd8dc8d9c1dca0fb630f3b0abeb914a7654",
+        "rev": "1d30663744b1dd0eab9379806a01b94839355265",
         "type": "github"
       },
       "original": {
@@ -188,11 +188,11 @@
         "quickshell": "quickshell"
       },
       "locked": {
-        "lastModified": 1797795699,
-        "narHash": "sha256-OJRURmXbum1oGCTtSeZ/OqyQQDcilNJZ8Ke6sbQxZDQ=",
+        "lastModified": 1798305616,
+        "narHash": "sha256-i0q2PFcRQ8qfy7Tz2SYCEDgXiB6Bl/zHJohap1UDguM=",
         "owner": "caelestia-dots",
         "repo": "shell",
-        "rev": "dd7414e21f7185ac0c4b1bea15b7beb9cff9ff91",
+        "rev": "84a08ca45e2e9d1ad65080a50048d206e61a2804",
         "type": "github"
       },
       "original": {
@@ -1567,11 +1567,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -1821,11 +1821,11 @@
         "rev": "9b0f339b19057f4731bf3b48293307d7ef241671",
         "revCount": 879,
         "type": "git",
-        "url": "https://git.outfoxxed.me/outfoxxed/quickshell"
+        "url": "https://git.outfoxxed.me/quickshell/quickshell"
       },
       "original": {
         "type": "git",
-        "url": "https://git.outfoxxed.me/outfoxxed/quickshell"
+        "url": "https://git.outfoxxed.me/quickshell/quickshell"
       }
     },
     "quickshell_2": {
