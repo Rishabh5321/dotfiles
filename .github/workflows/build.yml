@@ -2,7 +2,6 @@ name: Check and Build Flake Config
 
 permissions:
   contents: read
-  pull-requests: write
 
 env:
   EXTRA_NIX_CONFIG: |
@@ -42,6 +41,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@v23
@@ -49,7 +50,7 @@ jobs:
           extra-conf: ${{ env.EXTRA_NIX_CONFIG }}
 
       - name: Run Flake Check
-        uses: DeterminateSystems/flake-checker-action@main
+        uses: DeterminateSystems/flake-checker-action@v14
 
       - name: Flake check
         run: |
@@ -57,15 +58,26 @@ jobs:
 
       - name: Generate matrix from nixosConfigurations
         id: set-matrix
+        env:
+          SPECIFIC_HOST: ${{ inputs.specific_host }}
         run: |
-          if [ -n "${{ github.event.inputs.specific_host }}" ]; then
+          ALL_HOSTS=$(nix eval --json .#nixosConfigurations --apply 'builtins.attrNames')
+          if ! jq -e 'all(.[]; test("^[A-Za-z0-9._-]+$"))' <<<"$ALL_HOSTS" >/dev/null; then
+            echo "::error::nixosConfigurations contains a hostname with unsupported characters"
+            exit 1
+          fi
+          if [[ -n "$SPECIFIC_HOST" ]]; then
             # If a specific host was provided, only build that one
-            HOSTS=$(echo '["${{ github.event.inputs.specific_host }}"]' | jq -c .)
+            if ! jq -e --arg host "$SPECIFIC_HOST" 'index($host) != null' <<<"$ALL_HOSTS" >/dev/null; then
+              echo "::error::Unknown host: $SPECIFIC_HOST"
+              exit 1
+            fi
+            HOSTS=$(jq -cn --arg host "$SPECIFIC_HOST" '[$host]')
           else
             # Otherwise build all hosts from the flake
-            HOSTS=$(nix eval --json .#nixosConfigurations --apply 'builtins.attrNames' | jq -c .)
+            HOSTS=$(jq -c . <<<"$ALL_HOSTS")
           fi
-          echo "matrix={\"hostname\":$HOSTS}" >> "$GITHUB_OUTPUT"
+          printf 'matrix={"hostname":%s}\n' "$HOSTS" >> "$GITHUB_OUTPUT"
 
   build_config:
     name: Build ${{ matrix.hostname }}
@@ -88,12 +100,14 @@ jobs:
           remove_folders: "/usr/share/swift /usr/share/miniconda /usr/share/az* /usr/share/glade* /usr/local/lib/node_modules /usr/local/share/chromium /usr/local/share/powershell"
 
       - name: Enable Swap
-        uses: pierotofy/set-swap-space@master
+        uses: pierotofy/set-swap-space@fc79b3f67fa8a838184ce84a674ca12238d2c761 # master
         with:
           swap-size-gb: 10
 
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@v23
@@ -101,6 +115,7 @@ jobs:
           extra-conf: ${{ env.EXTRA_NIX_CONFIG }}
 
       - name: Setup Cachix
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: cachix/cachix-action@v18
         with:
           name: rishabh5321
@@ -108,14 +123,27 @@ jobs:
 
       - name: Build NixOS configuration
         id: build
+        env:
+          HOST: ${{ matrix.hostname }}
+          PUSH_TO_CACHE: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
         run: |
           set -o pipefail
-          echo "Starting Nix build for ${{ matrix.hostname }}..."
+          if [[ ! "$HOST" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "::error::Invalid hostname: $HOST"
+            exit 1
+          fi
+          echo "Starting Nix build for $HOST..."
           mkdir -p logs
           start_time=$(date +%s)
-          cachix watch-exec rishabh5321 -- \
-            nix build .#nixosConfigurations.${{ matrix.hostname }}.config.system.build.toplevel \
-            -L --print-build-logs --out-link result-${{ matrix.hostname }} 2>&1 | tee logs/build_output.log
+          if [[ "$PUSH_TO_CACHE" == "true" ]]; then
+            BUILD_CMD=(cachix watch-exec rishabh5321 -- \
+              nix build ".#nixosConfigurations.${HOST}.config.system.build.toplevel" \
+              -L --print-build-logs --out-link "result-${HOST}")
+          else
+            BUILD_CMD=(nix build ".#nixosConfigurations.${HOST}.config.system.build.toplevel" \
+              -L --print-build-logs --out-link "result-${HOST}")
+          fi
+          "${BUILD_CMD[@]}" 2>&1 | tee logs/build_output.log
           end_time=$(date +%s)
           build_duration=$((end_time - start_time))
           echo "Build duration: $build_duration seconds"
@@ -137,14 +165,18 @@ jobs:
     steps:
       - name: Checkout repository # Needed to access workflow details potentially
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Determine overall status
         id: determine_status
+        env:
+          BUILD_RESULT: ${{ needs.build_config.result }}
         run: |
           # Check the outcome of the job it depends on.
           # needs.build_config.result will be 'success' only if ALL matrix jobs succeeded.
           # If any failed, it will be 'failure'. If skipped, 'skipped'.
-          STATUS="${{ needs.build_config.result }}"
+          STATUS="$BUILD_RESULT"
           MESSAGE_STATUS=""
           if [[ "$STATUS" == "success" ]]; then
             MESSAGE_STATUS="✅ Build successful!"
@@ -155,29 +187,39 @@ jobs:
           else
             MESSAGE_STATUS="❓ Build status unknown ($STATUS)."
           fi
-          echo "message_status=$MESSAGE_STATUS" >> "$GITHUB_OUTPUT"
+          printf 'message_status=%s\n' "$MESSAGE_STATUS" >> "$GITHUB_OUTPUT"
 
       - name: Get branch/PR info
         id: get-ref-info
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR_BASE_REF: ${{ github.event.pull_request.base.ref }}
+          REF_NAME: ${{ github.ref_name }}
+          SPECIFIC_HOST: ${{ inputs.specific_host }}
         run: |
-          REF_INFO=""
-          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            REF_INFO="PR #${{ github.event.pull_request.number }} (${{ github.event.pull_request.head.ref }} -> ${{ github.event.pull_request.base.ref }})"
-          elif [[ "${{ github.event_name }}" == "push" ]]; then
-            REF_INFO="Branch: ${{ github.ref_name }}"
-          elif [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            REF_INFO="Manual run on branch: ${{ github.ref_name }}"
-            SPECIFIC_HOST="${{ github.event.inputs.specific_host }}"
-            if [[ -n "$SPECIFIC_HOST" ]]; then
-              REF_INFO="$REF_INFO (Specific host: $SPECIFIC_HOST)"
-            fi
-          else
-            REF_INFO="Event: ${{ github.event_name }}"
-          fi
-          echo "ref_info=$REF_INFO" >> "$GITHUB_OUTPUT"
+          case "$EVENT_NAME" in
+            pull_request)
+              REF_INFO="PR #${PR_NUMBER} (${PR_HEAD_REF} -> ${PR_BASE_REF})"
+              ;;
+            push)
+              REF_INFO="Branch: ${REF_NAME}"
+              ;;
+            workflow_dispatch)
+              REF_INFO="Manual run on branch: ${REF_NAME}"
+              if [[ -n "$SPECIFIC_HOST" ]]; then
+                REF_INFO="${REF_INFO} (Specific host: ${SPECIFIC_HOST})"
+              fi
+              ;;
+            *)
+              REF_INFO="Event: ${EVENT_NAME}"
+              ;;
+          esac
+          printf 'ref_info=%s\n' "$REF_INFO" >> "$GITHUB_OUTPUT"
 
       - name: Send Telegram Message
-        uses: appleboy/telegram-action@v1.1.2 # Use a Telegram action
+        uses: appleboy/telegram-action@v1.1.2
         with:
           to: ${{ secrets.CHAT_ID }}
           token: ${{ secrets.TELEGRAM_TOKEN }}
@@ -198,11 +240,14 @@ jobs:
     needs: [build_config]
     if: always()
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - name: Check build matrix status
+        env:
+          BUILD_RESULT: ${{ needs.build_config.result }}
         run: |
           # needs.build_config.result will only be 'success' if all matrix jobs pass
-          if [[ "${{ needs.build_config.result }}" == "success" ]]; then
+          if [[ "$BUILD_RESULT" == "success" ]]; then
             echo "All matrix builds passed successfully!"
             exit 0
           else
