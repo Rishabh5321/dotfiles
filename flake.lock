@@ -2044,11 +2044,11 @@
         "nixpkgs": "nixpkgs_12"
       },
       "locked": {
-        "lastModified": 1798445644,
-        "narHash": "sha256-+cfwH2whvWYkIXhBojGGXJm1t0yO7MUyS7jtzJgzm9M=",
+        "lastModified": 1798558406,
+        "narHash": "sha256-9u+FVZNvUmYhOdDB2AddWQX/q5wJRYFWzsJ81rKAW64=",
         "owner": "SurgeDM",
         "repo": "Surge",
-        "rev": "ca3f613ae0bdde997c5db49a8d084acd8404c409",
+        "rev": "6e206b3dcefd3462fb252cd4796fbd0f17329313",
         "type": "github"
       },
       "original": {
