@@ -1227,11 +1227,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1798526440,
-        "narHash": "sha256-F86kjn6ZP2rgQijOpze6Rh2Fp4q9Lu2SlbIBG7Wpao0=",
+        "lastModified": 1798609408,
+        "narHash": "sha256-LQoTgOehoXv861JHcll1hjajVYV6gXPDfE9JN1y2pPI=",
         "owner": "fufexan",
         "repo": "nix-gaming",
-        "rev": "c0b9a346f79e8fabe8fe595867ffee81b666db41",
+        "rev": "055d288d70dbb04f3de5a35159d8e529c7731bea",
         "type": "github"
       },
       "original": {
