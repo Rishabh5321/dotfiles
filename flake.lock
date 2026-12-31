@@ -2064,11 +2064,11 @@
         "userborn": "userborn"
       },
       "locked": {
-        "lastModified": 1798672394,
-        "narHash": "sha256-jyaLY5RQ4AqDHJzN4A6PDGCU4sUCmeo2ykiQJ6TqwJI=",
+        "lastModified": 1798705658,
+        "narHash": "sha256-tEB2qQj334yp8coWJuGTA8qvKxcUqz0zBpIpkDQmW8A=",
         "owner": "numtide",
         "repo": "system-manager",
-        "rev": "1d56ea62c20e16d3940a7208708aedaaf3dc2bba",
+        "rev": "ed257dba6df0ef7ba90e31106c69526e7102168c",
         "type": "github"
       },
       "original": {
