@@ -46,8 +46,9 @@
   # ];
 
   fileSystems."/mnt/Raid" = {
-    device = "/dev/disk/by-uuid/603A67F03A67C220";
-    fsType = "ntfs";
+      device = "/dev/disk/by-uuid/fc2710e1-0783-4a7d-895e-ca14a67acdaa";
+      fsType = "ext4";
+      options = [ "nofail" ];
   };
 
   fileSystems."/mnt/E_Disk" = {
